@@ -1,0 +1,38 @@
+[
+ {
+  "quality": "original",
+  "accuracy": 0.99675,
+  "recall_fake": 0.998,
+  "f1": 0.9967540574282148,
+  "roc_auc": 0.99991975,
+  "mean_fake_prob_on_fakes": 0.9969147169589996,
+  "mean_fake_prob_on_reals": 0.007663987316172341
+ },
+ {
+  "quality": 90,
+  "accuracy": 0.9935,
+  "recall_fake": 0.9975,
+  "f1": 0.9935258964143426,
+  "roc_auc": 0.9999,
+  "mean_fake_prob_on_fakes": 0.9959653730727732,
+  "mean_fake_prob_on_reals": 0.012792214130530942
+ },
+ {
+  "quality": 70,
+  "accuracy": 0.99125,
+  "recall_fake": 0.993,
+  "f1": 0.9912652857499377,
+  "roc_auc": 0.9996420000000001,
+  "mean_fake_prob_on_fakes": 0.9900739636663347,
+  "mean_fake_prob_on_reals": 0.01537353090856094
+ },
+ {
+  "quality": 50,
+  "accuracy": 0.981,
+  "recall_fake": 0.984,
+  "f1": 0.9810568295114656,
+  "roc_auc": 0.998549125,
+  "mean_fake_prob_on_fakes": 0.9809503354656981,
+  "mean_fake_prob_on_reals": 0.027034534814783417
+ }
+]

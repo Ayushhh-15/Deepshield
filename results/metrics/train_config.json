@@ -1,0 +1,12 @@
+{
+ "seed": 42,
+ "epochs": 8,
+ "batch": 32,
+ "lr": 0.0003,
+ "model": "efficientnet_b0 (ImageNet pretrained)",
+ "labels": {
+  "real": 0,
+  "fake": 1
+ },
+ "best_val_auc": 0.9999725
+}

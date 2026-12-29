@@ -1,0 +1,37 @@
+[
+ {
+  "epoch": 1,
+  "val_stylegan_acc": 0.986,
+  "val_sd_acc": 0.98,
+  "score": 0.983,
+  "sec": 140.85741090774536
+ },
+ {
+  "epoch": 2,
+  "val_stylegan_acc": 0.993,
+  "val_sd_acc": 0.985,
+  "score": 0.989,
+  "sec": 75.15858817100525
+ },
+ {
+  "epoch": 3,
+  "val_stylegan_acc": 0.99,
+  "val_sd_acc": 0.98,
+  "score": 0.985,
+  "sec": 75.42144894599915
+ },
+ {
+  "epoch": 4,
+  "val_stylegan_acc": 0.993,
+  "val_sd_acc": 0.975,
+  "score": 0.984,
+  "sec": 84.95581555366516
+ },
+ {
+  "epoch": 5,
+  "val_stylegan_acc": 0.993,
+  "val_sd_acc": 0.975,
+  "score": 0.984,
+  "sec": 83.99852728843689
+ }
+]

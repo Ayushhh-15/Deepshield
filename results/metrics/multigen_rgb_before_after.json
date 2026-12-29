@@ -1,0 +1,34 @@
+{
+ "before | StyleGAN test | clean": {
+  "acc": 0.9975,
+  "auc": 0.999909
+ },
+ "before | StyleGAN test | q70": {
+  "acc": 0.992,
+  "auc": 0.999706
+ },
+ "before | SD test (held-out 200) | clean": {
+  "acc": 0.6175,
+  "auc": 0.9060499999999999
+ },
+ "before | SD test (held-out 200) | q70": {
+  "acc": 0.65,
+  "auc": 0.8793375
+ },
+ "after | StyleGAN test | clean": {
+  "acc": 0.995,
+  "auc": 0.9998640000000001
+ },
+ "after | StyleGAN test | q70": {
+  "acc": 0.9865,
+  "auc": 0.999349
+ },
+ "after | SD test (held-out 200) | clean": {
+  "acc": 0.995,
+  "auc": 0.9999500000000001
+ },
+ "after | SD test (held-out 200) | q70": {
+  "acc": 0.9725,
+  "auc": 0.998375
+ }
+}

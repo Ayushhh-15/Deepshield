@@ -1,0 +1,142 @@
+{
+ "clean": [
+  {
+   "branch": "RGB CNN",
+   "auc": 0.8853244897959185,
+   "accuracy": 0.6171428571428571,
+   "fake_detection_rate": 0.23857142857142857,
+   "real_correct_rate": 0.9957142857142857,
+   "confusion [[TN,FP],[FN,TP]]": [
+    [
+     697,
+     3
+    ],
+    [
+     533,
+     167
+    ]
+   ]
+  },
+  {
+   "branch": "Frequency CNN",
+   "auc": 0.6231020408163266,
+   "accuracy": 0.5514285714285714,
+   "fake_detection_rate": 0.25857142857142856,
+   "real_correct_rate": 0.8442857142857143,
+   "confusion [[TN,FP],[FN,TP]]": [
+    [
+     591,
+     109
+    ],
+    [
+     519,
+     181
+    ]
+   ]
+  },
+  {
+   "branch": "Noise-residual CNN",
+   "auc": 0.7822755102040817,
+   "accuracy": 0.545,
+   "fake_detection_rate": 0.09714285714285714,
+   "real_correct_rate": 0.9928571428571429,
+   "confusion [[TN,FP],[FN,TP]]": [
+    [
+     695,
+     5
+    ],
+    [
+     632,
+     68
+    ]
+   ]
+  },
+  {
+   "branch": "Fused (all three)",
+   "auc": 0.8805142857142856,
+   "accuracy": 0.5557142857142857,
+   "fake_detection_rate": 0.11428571428571428,
+   "real_correct_rate": 0.9971428571428571,
+   "confusion [[TN,FP],[FN,TP]]": [
+    [
+     698,
+     2
+    ],
+    [
+     620,
+     80
+    ]
+   ]
+  }
+ ],
+ "jpeg_q70": [
+  {
+   "branch": "RGB CNN",
+   "auc": 0.8680775510204082,
+   "accuracy": 0.6428571428571429,
+   "fake_detection_rate": 0.29285714285714287,
+   "real_correct_rate": 0.9928571428571429,
+   "confusion [[TN,FP],[FN,TP]]": [
+    [
+     695,
+     5
+    ],
+    [
+     495,
+     205
+    ]
+   ]
+  },
+  {
+   "branch": "Frequency CNN",
+   "auc": 0.6062612244897959,
+   "accuracy": 0.56,
+   "fake_detection_rate": 0.32571428571428573,
+   "real_correct_rate": 0.7942857142857143,
+   "confusion [[TN,FP],[FN,TP]]": [
+    [
+     556,
+     144
+    ],
+    [
+     472,
+     228
+    ]
+   ]
+  },
+  {
+   "branch": "Noise-residual CNN",
+   "auc": 0.7982775510204081,
+   "accuracy": 0.5992857142857143,
+   "fake_detection_rate": 0.22714285714285715,
+   "real_correct_rate": 0.9714285714285714,
+   "confusion [[TN,FP],[FN,TP]]": [
+    [
+     680,
+     20
+    ],
+    [
+     541,
+     159
+    ]
+   ]
+  },
+  {
+   "branch": "Fused (all three)",
+   "auc": 0.8684816326530611,
+   "accuracy": 0.6057142857142858,
+   "fake_detection_rate": 0.22,
+   "real_correct_rate": 0.9914285714285714,
+   "confusion [[TN,FP],[FN,TP]]": [
+    [
+     694,
+     6
+    ],
+    [
+     546,
+     154
+    ]
+   ]
+  }
+ ]
+}

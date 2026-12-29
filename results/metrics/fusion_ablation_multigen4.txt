@@ -1,0 +1,35 @@
+
+StyleGAN test, clean:
+  RGB only                         AUC=0.99986  acc=0.9950
+  RGB + noise                      AUC=0.99997  acc=0.9985
+  RGB + NPR                        AUC=0.99994  acc=0.9965
+  RGB + noise + NPR                AUC=0.99998  acc=0.9985
+  All four (RGB+freq+noise+NPR)    AUC=0.99997  acc=0.9970
+  NPR only                         AUC=0.99732  acc=0.9755
+
+StyleGAN test, q70:
+  RGB only                         AUC=0.99935  acc=0.9855
+  RGB + noise                      AUC=0.99956  acc=0.9875
+  RGB + NPR                        AUC=0.99951  acc=0.9865
+  RGB + noise + NPR                AUC=0.99959  acc=0.9895
+  All four (RGB+freq+noise+NPR)    AUC=0.99963  acc=0.9895
+  NPR only                         AUC=0.99215  acc=0.9570
+
+SD held-out test, clean:
+  RGB only                         AUC=0.99995  acc=0.9925
+  RGB + noise                      AUC=1.00000  acc=1.0000
+  RGB + NPR                        AUC=1.00000  acc=1.0000
+  RGB + noise + NPR                AUC=1.00000  acc=1.0000
+  All four (RGB+freq+noise+NPR)    AUC=1.00000  acc=0.9975
+  NPR only                         AUC=0.99970  acc=0.9950
+
+SD held-out test, q70:
+  RGB only                         AUC=0.99832  acc=0.9750
+  RGB + noise                      AUC=0.99972  acc=0.9900
+  RGB + NPR                        AUC=0.99935  acc=0.9850
+  RGB + noise + NPR                AUC=0.99985  acc=0.9900
+  All four (RGB+freq+noise+NPR)    AUC=0.99972  acc=0.9900
+  NPR only                         AUC=0.99602  acc=0.9650
+
+All-four weights [rgb, freq, noise, npr]: [0.37635585 0.24779035 0.56001237 0.10105098]
+RGB+noise+NPR weights [rgb, noise, npr]: [0.37078273 0.56020102 0.14543523]

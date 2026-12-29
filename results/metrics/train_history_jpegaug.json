@@ -1,0 +1,102 @@
+[
+ {
+  "epoch": 1,
+  "train_loss": 0.24926197032928465,
+  "val_clean_acc": 0.982,
+  "val_clean_auc": 0.998288375,
+  "val_q70_acc": 0.949,
+  "val_q70_auc": 0.990614125,
+  "score": 0.9655,
+  "seconds": 271.46694350242615
+ },
+ {
+  "epoch": 2,
+  "train_loss": 0.11276282544918359,
+  "val_clean_acc": 0.98,
+  "val_clean_auc": 0.998966625,
+  "val_q70_acc": 0.96725,
+  "val_q70_auc": 0.995801125,
+  "score": 0.973625,
+  "seconds": 114.94074153900146
+ },
+ {
+  "epoch": 3,
+  "train_loss": 0.07464896237403154,
+  "val_clean_acc": 0.99125,
+  "val_clean_auc": 0.9996729999999999,
+  "val_q70_acc": 0.979,
+  "val_q70_auc": 0.997638375,
+  "score": 0.985125,
+  "seconds": 120.303053855896
+ },
+ {
+  "epoch": 4,
+  "train_loss": 0.051779339684918525,
+  "val_clean_acc": 0.9885,
+  "val_clean_auc": 0.9995158749999999,
+  "val_q70_acc": 0.9765,
+  "val_q70_auc": 0.99732625,
+  "score": 0.9825,
+  "seconds": 118.42053604125977
+ },
+ {
+  "epoch": 5,
+  "train_loss": 0.037617284635547546,
+  "val_clean_acc": 0.9905,
+  "val_clean_auc": 0.9998086249999999,
+  "val_q70_acc": 0.97425,
+  "val_q70_auc": 0.998123625,
+  "score": 0.982375,
+  "seconds": 119.72091913223267
+ },
+ {
+  "epoch": 6,
+  "train_loss": 0.0310319232910173,
+  "val_clean_acc": 0.99325,
+  "val_clean_auc": 0.9998130000000001,
+  "val_q70_acc": 0.9805,
+  "val_q70_auc": 0.999015875,
+  "score": 0.986875,
+  "seconds": 122.21404695510864
+ },
+ {
+  "epoch": 7,
+  "train_loss": 0.01820873885732144,
+  "val_clean_acc": 0.994,
+  "val_clean_auc": 0.999897625,
+  "val_q70_acc": 0.9875,
+  "val_q70_auc": 0.999231125,
+  "score": 0.99075,
+  "seconds": 112.65340161323547
+ },
+ {
+  "epoch": 8,
+  "train_loss": 0.013427739093161653,
+  "val_clean_acc": 0.99425,
+  "val_clean_auc": 0.999891,
+  "val_q70_acc": 0.98825,
+  "val_q70_auc": 0.99913925,
+  "score": 0.99125,
+  "seconds": 112.91649198532104
+ },
+ {
+  "epoch": 9,
+  "train_loss": 0.009046031278156442,
+  "val_clean_acc": 0.995,
+  "val_clean_auc": 0.99993075,
+  "val_q70_acc": 0.99025,
+  "val_q70_auc": 0.9993722500000001,
+  "score": 0.992625,
+  "seconds": 113.09794187545776
+ },
+ {
+  "epoch": 10,
+  "train_loss": 0.009051035324553959,
+  "val_clean_acc": 0.99475,
+  "val_clean_auc": 0.9999255,
+  "val_q70_acc": 0.989,
+  "val_q70_auc": 0.99936,
+  "score": 0.9918750000000001,
+  "seconds": 112.93563199043274
+ }
+]

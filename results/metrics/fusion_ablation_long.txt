@@ -1,0 +1,18 @@
+
+Fusion ablation, test clean (fit on valid clean+q70, frequency = 14-epoch model):
+  RGB CNN only               AUC=0.99992  acc=0.9970
+  RGB + frequency            AUC=0.99993  acc=0.9972
+  RGB + noise                AUC=0.99996  acc=0.9978
+  RGB + frequency + noise    AUC=0.99996  acc=0.9978
+  Frequency only             AUC=0.92932  acc=0.8585
+  Noise only                 AUC=0.99980  acc=0.9948
+
+Fusion ablation, test q70 (fit on valid clean+q70, frequency = 14-epoch model):
+  RGB CNN only               AUC=0.99964  acc=0.9905
+  RGB + frequency            AUC=0.99969  acc=0.9912
+  RGB + noise                AUC=0.99976  acc=0.9920
+  RGB + frequency + noise    AUC=0.99977  acc=0.9920
+  Frequency only             AUC=0.89956  acc=0.8223
+  Noise only                 AUC=0.99841  acc=0.9818
+
+Fusion weights [rgb, freq, noise]: [0.60233638 0.06261262 0.37117905] bias: [-0.52647522]

@@ -1,0 +1,30 @@
+
+StyleGAN test, clean (fusion fit on validation, clean + q70):
+  RGB only                   AUC=0.99986  acc=0.9950
+  RGB + noise                AUC=0.99997  acc=0.9985
+  RGB + frequency + noise    AUC=0.99996  acc=0.9975
+  Frequency only             AUC=0.92680  acc=0.8495
+  Noise only                 AUC=0.99977  acc=0.9900
+
+StyleGAN test, q70 (fusion fit on validation, clean + q70):
+  RGB only                   AUC=0.99935  acc=0.9855
+  RGB + noise                AUC=0.99956  acc=0.9875
+  RGB + frequency + noise    AUC=0.99962  acc=0.9885
+  Frequency only             AUC=0.89522  acc=0.8135
+  Noise only                 AUC=0.99770  acc=0.9745
+
+SD held-out test, clean (fusion fit on validation, clean + q70):
+  RGB only                   AUC=0.99995  acc=0.9925
+  RGB + noise                AUC=1.00000  acc=1.0000
+  RGB + frequency + noise    AUC=0.99997  acc=0.9950
+  Frequency only             AUC=0.60070  acc=0.5400
+  Noise only                 AUC=0.99992  acc=0.9925
+
+SD held-out test, q70 (fusion fit on validation, clean + q70):
+  RGB only                   AUC=0.99832  acc=0.9750
+  RGB + noise                AUC=0.99972  acc=0.9900
+  RGB + frequency + noise    AUC=0.99960  acc=0.9875
+  Frequency only             AUC=0.57210  acc=0.5450
+  Noise only                 AUC=0.99948  acc=0.9925
+
+Fusion weights [rgb, freq, noise]: [0.40149689 0.27557401 0.61566283] bias: [-0.53077762]
